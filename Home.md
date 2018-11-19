@@ -19,7 +19,7 @@ Links can be identified with:
 :class
 ```
 
-**Code**
+**example**
 
 ```ruby
 link = @page.link_with(text: 'Link Text')
