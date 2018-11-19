@@ -44,3 +44,9 @@ form.submit
 ```
 
 Forms can be searched with form_with and forms_with. 
+
+Submit can also take a parameter of the button name. 
+
+```ruby
+form.submit('btnName')
+```
