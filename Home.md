@@ -12,7 +12,10 @@
 ### Link
 
 Links can be identified with:
-* ```ruby :id```
+```ruby 
+:id
+:text
+```
 
 ```ruby
 link = @page.link_with(text: 'Link Text')
