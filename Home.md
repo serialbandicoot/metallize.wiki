@@ -4,6 +4,6 @@
 
 ### Links
 
-`Ruby
+`
 link = @page.link_with(text: 'UKSA')
 `
