@@ -19,14 +19,14 @@ Links can be identified with:
 :class
 ```
 
-**example**
+**link example**
 
 ```ruby
 link = @page.link_with(text: 'Link Text')
 link.click
 ```
 
-### Links
+**links example**
 
 ```ruby
 links = @page.links_with(text: 'Text')
