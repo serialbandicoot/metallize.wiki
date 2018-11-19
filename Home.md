@@ -33,4 +33,14 @@ links = @page.links_with(text: 'Text')
 links[0].click
 ```
 
-### a
+### Forms
+
+Access the form and add in the fields required.
+
+```ruby
+form = @page.forms.first
+form['input_name'] = 'new input value'
+form.submit
+```
+
+Forms can be searched with form_with and forms_with. 
