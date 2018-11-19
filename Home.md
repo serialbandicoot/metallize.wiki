@@ -16,8 +16,10 @@ Links can be identified with:
 :id
 :text
 :href
-
+:class
 ```
+
+**Code**
 
 ```ruby
 link = @page.link_with(text: 'Link Text')
