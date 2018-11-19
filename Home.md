@@ -15,6 +15,8 @@ Links can be identified with:
 ```ruby 
 :id
 :text
+:href
+
 ```
 
 ```ruby
