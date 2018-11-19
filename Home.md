@@ -7,6 +7,7 @@
 ```ruby
 @metz = Metallize.new(:chrome)
 @page = @metz.get "http://example.com"
+```
 
 ### Link
 
