@@ -7,9 +7,11 @@
 ```ruby
 @metz = Metallize.new(:chrome)
 @page = @metz.get "http://example.com"
-```
 
 ### Link
+
+Links can be identified with:
+* :id
 
 ```ruby
 link = @page.link_with(text: 'Link Text')
