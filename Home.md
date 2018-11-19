@@ -9,8 +9,16 @@
 @page = @metz.get "http://example.com"
 ```
 
-### Links
+### Link
 
 ```ruby
 link = @page.link_with(text: 'Link Text')
+link.click
+```
+
+### Links
+
+```ruby
+links = @page.links_with(text: 'Text')
+links[0].click
 ```
