@@ -1,4 +1,5 @@
-Welcome to the metallize wiki!
+# Welcome to the metallize wiki!
 
-The Basics - Interacting with objects 
+## The Basics - Interacting with objects 
 
+### Links
