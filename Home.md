@@ -45,6 +45,12 @@ form.submit
 
 Forms can be searched with form_with and forms_with. 
 
+```ruby
+form = @page.form_with(name: 'FormName')
+form['input_name'] = 'new input value'
+form.submit
+```
+
 Submit can also take a parameter of the button name. 
 
 ```ruby
