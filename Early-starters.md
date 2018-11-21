@@ -20,3 +20,11 @@ git clone https://github.com/serialbandicoot/metallize.git
 ## Creating a new branch
 
 In order to contribute a branch off develop is recommended. 
+
+From the root directory e.g. metallize
+
+```bash
+git checkout -b feature-branch-name
+```
+
+
