@@ -51,3 +51,26 @@ This will add the changes to your local feature branch
 
 `git push`
 This will push the changes locally to a remote branch. You may get a message telling the branch does not exist and to copy and try again. Do this!
+
+## Making more changes 
+
+Whilst the branch is still available you can repeat the above steps. 
+
+## Creating a Pull Request (PR)
+
+GitHub should now be aware of your branch. You can check on the main library homepage. 
+
+Select Create Pull Request choosing your feature branch and master. 
+
+## Review
+
+The owner of the library will review the changes and more than likely tell you how to do it
+differently. Sadly they have the keys, persevere!
+
+If you need to make changes, follow the procedure outlined above. 
+
+Once key holder is happy you can merge. 
+
+## Merge conflict.
+
+It just happens! Before you attempt to merge it’s worth pulling in any changes from the master branch into your local one. This will allow you to firstly keep up with master and second to minimise merge conflicts. 
