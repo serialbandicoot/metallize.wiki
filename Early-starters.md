@@ -124,6 +124,5 @@ The merge. Select the following.
 
 ```bash
 ESC key
-:
-q!
+:q!
 ```
