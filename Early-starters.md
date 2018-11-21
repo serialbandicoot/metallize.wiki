@@ -118,3 +118,12 @@ git stash pop
 Git helpfully will highlight all areas which it cannot automatically merge. If you open the file in a text editor. You will see <<< GIT STUFF. 
 
 Use an editor, which helps resolve merge conflicts. Doing this manually will bring pain. 
+
+Sometime a window will pop up with the details of
+The merge. Select the following. 
+
+```bash
+ESC key
+:
+q!
+```
