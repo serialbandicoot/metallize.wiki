@@ -41,3 +41,13 @@ git push
 ```
 
 `git status`
+This will show changes you’ve made on the current branch 
+
+`git add .`
+This will stage all files show in the `git status` report. 
+
+`git commit -m "comments"`
+This will add the changes to your local feature branch 
+
+`git push`
+This will push the changes locally to a remote branch. You may get a message telling the branch does not exist and to copy and try again. Do this!
