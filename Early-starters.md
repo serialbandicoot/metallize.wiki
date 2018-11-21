@@ -29,6 +29,15 @@ git checkout -b feature-branch-name
 
 if your using an IDE, like RubyMine open the project and look out for the switched brach. 
 
-## Making changes
+## Making changes and commiting
 
+After making a change for example to an existing file/s you can check the change before pushing. 
 
+```bash
+git status
+git add .
+git commit -m "These are my changes I hope you like them"
+git push
+```
+
+`git status`
