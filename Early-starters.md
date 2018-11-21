@@ -6,4 +6,12 @@ This atlassian tutorial is a greate place to start.
 
 https://www.atlassian.com/git/tutorials/install-git
 
+## Clone the repo
 
+Using the CMD provided by git bash or the Mac terminal. 
+
+```bash
+mkdir Projects
+cd Projects
+git clone 
+```
