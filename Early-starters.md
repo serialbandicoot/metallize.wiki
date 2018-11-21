@@ -27,4 +27,8 @@ From the root directory e.g. metallize
 git checkout -b feature-branch-name
 ```
 
+if your using an IDE, like RubyMine open the project and look out for the switched brach. 
+
+## Making changes
+
 
