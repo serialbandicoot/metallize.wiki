@@ -87,3 +87,28 @@ git pull master
 git checkout feature-branch 
 git merge master
 ```
+
+3.
+```bash
+git merge origin/master
+```
+
+With the second option if you switch branch and you have made changes then you will need to stash them or commit them first. 
+
+## Stashing 
+
+If you have some changes, however you want to quickly switch branch without going through a commit. You can stash. 
+
+```bash
+git stash
+```
+
+You can now switch branch without errors or warnings. 
+
+However you’ve now got stashed changes. 
+
+If for example you want to apply the changes you have stashed to another branch. Switch into it with `git checkout branch-name` then. 
+
+```bash
+git stash pop
+```
