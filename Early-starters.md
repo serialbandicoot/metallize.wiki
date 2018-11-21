@@ -74,3 +74,16 @@ Once key holder is happy you can merge.
 ## Merge conflict.
 
 It just happens! Before you attempt to merge it’s worth pulling in any changes from the master branch into your local one. This will allow you to firstly keep up with master and second to minimise merge conflicts. 
+
+To pull in changes from master, there are severel options. 
+
+1.
+`git pull master`
+
+2.
+```bash
+git checkout master
+git pull master
+git checkout feature-branch 
+git merge master
+```
