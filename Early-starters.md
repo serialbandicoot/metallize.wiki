@@ -16,3 +16,7 @@ cd Projects
 git clone https://github.com/serialbandicoot/metallize.git
 # if using ssh git clone git@github.com:serialbandicoot/metallize.git
 ```
+
+## Creating a new branch
+
+In order to contribute a branch off develop is recommended. 
