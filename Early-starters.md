@@ -112,3 +112,9 @@ If for example you want to apply the changes you have stashed to another branch.
 ```bash
 git stash pop
 ```
+
+## Resolving Merge conflicts 
+
+Git helpfully will highlight all areas which it cannot automatically merge. If you open the file in a text editor. You will see <<< GIT STUFF. 
+
+Use an editor, which helps resolve merge conflicts. Doing this manually will bring pain. 
