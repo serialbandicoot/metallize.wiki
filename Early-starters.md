@@ -14,5 +14,5 @@ Using the CMD provided by git bash or the Mac terminal.
 mkdir Projects
 cd Projects
 git clone https://github.com/serialbandicoot/metallize.git
-# if using ssh 
+# if using ssh git clone git@github.com:serialbandicoot/metallize.git
 ```
